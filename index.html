@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TO DO LIST</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside>
+<h2>✦ TO DO LIST</h2>
+<p>YOUR PERSONAL DESK</p>
+<nav>
+<button data-filter="all" class="active">▦ All Tasks</button>
+<button data-filter="today">◷ Today</button>
+<button data-filter="upcoming">▤ Upcoming</button>
+<button data-filter="completed">✓ Completed</button>
+<button data-filter="history">↺ History</button>
+</nav>
+<h4>PROJECTS</h4>
+<div id="projects"></div>
+<button id="addProject">+ New Project</button>
+</aside>
+<main>
+<header>
+<div><small id="date"></small><h1>Make today <em>count.</em></h1><p>Your little steps matter.</p></div>
+<b>SD</b>
+</header>
+<section class="stats">
+<div>ALL TASKS<h2 id="total">0</h2></div>
+<div>COMPLETED<h2 id="done">0</h2></div>
+<div>PROGRESS<h2 id="score">0%</h2></div>
+</section>
+<section class="desk">
+<div>
+<h2 id="heading">My Tasks</h2>
+<form id="taskForm">
+<input id="taskInput" placeholder="Add something to do..." required>
+<input id="due" type="date">
+<select id="priority"><option>Medium</option><option>High</option><option>Low</option></select>
+<select id="project"><option>Personal</option></select>
+<input id="notes" placeholder="Add a note (optional)">
+<select id="repeat">
+<option value="">No repeat</option>
+<option value="daily">Daily</option>
+<option value="weekly">Weekly</option>
+<option value="monthly">Monthly</option>
+</select>
+<button>+ Add</button>
+</form>
+<div class="tools">
+<input id="search" placeholder="⌕ Search tasks...">
+<button id="reminders">♧ Enable Reminders</button>
+</div>
+<div id="tasks"></div>
+</div>
+<div class="panel">
+<h3>DAILY PROGRESS</h3>
+<h2 id="progress">0%</h2>
+<div class="bar"><div id="fill"></div></div>
+<h3>WEEKLY PRODUCTIVITY</h3>
+<div id="weekChart" class="week"></div>
+<h3>FOCUS TIMER</h3>
+<h1 id="timer">25:00</h1>
+<button id="start">Start</button>
+<button id="reset">Reset</button>
+<p class="tip">Small steps. Big achievements.</p>
+</div>
+</section>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
